@@ -1,0 +1,1 @@
+# Kyrgyzstan-Living-Standarts-2027-2031
